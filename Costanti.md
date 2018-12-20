@@ -29,3 +29,8 @@
 * TD04 = Nota di credito
 * TD05 = Nota di debito
 * TD06 = Parcella
+
+## Esigibilita IVA
+* D = esigibilità differita
+* I = esigibilità immediata
+* S = scissione dei pagamenti
