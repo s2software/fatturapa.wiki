@@ -34,3 +34,8 @@
 * D = esigibilità differita
 * I = esigibilità immediata
 * S = scissione dei pagamenti
+
+## Condizioni pagamento
+* TP01 = pagamento a rate
+* TP02 = pagamento completo
+* TP03 = anticipo
