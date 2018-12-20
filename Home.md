@@ -1,1 +1,1 @@
-Welcome to the fatturapa wiki!
+Benvenuti in FatturaPA wiki!
