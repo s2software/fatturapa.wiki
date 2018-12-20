@@ -1,3 +1,3 @@
-## FormatoTrasmissione
-* FPA12 = Fattura verso pubblica amministrazione
-* FPR12 = Fattura verso privati
+## Formato Trasmissione
+FPA12 = Fattura verso pubblica amministrazione
+FPR12 = Fattura verso privati
