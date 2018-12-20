@@ -21,3 +21,11 @@
 * RF17 = IVA per cassa (art. 32-bis, D.L. 83/2012)
 * RF19 = Regime forfettario
 * RF18 = Altro
+
+## Tipo documento
+* TD01 = Fattura
+* TD02 = Acconto / anticipo su fattura
+* TD03 = Acconto / anticipo su parcella
+* TD04 = Nota di credito
+* TD05 = Nota di debito
+* TD06 = Parcella
