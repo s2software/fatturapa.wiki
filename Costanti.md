@@ -38,7 +38,7 @@
 ## Natura motivo IVA non indicata
 * N1 = Escluse ex. art. 15
 * N2 = Non soggette
-* N3 = Non Imponibili
+* N3 = Non imponibili
 * N4 = Esenti
 * N5 = Regime del margine
 * N6 = Inversione contabile (reverse charge)
