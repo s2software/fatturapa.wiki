@@ -45,7 +45,6 @@
 * N3.2 = Non imponibili – cessioni intracomunitarie
 * N3.3 = Non imponibili – cessioni verso San Marino
 * N3.4 = Non imponibili – operazioni assimilate alle cessioni all'esportazione
-* N3.4 = Non imponibili – operazioni assimilate alle cessioni all'esportazione
 * N3.5 = Non imponibili – a seguito di dichiarazioni d’intento
 * N3.6 = Non imponibili – altre operazioni che non concorrono alla formazione del plafond
 * N4 = Esenti
