@@ -38,8 +38,8 @@
 ## Natura motivo IVA non indicata
 * N1 = Escluse ex art. 15
 * N2 = Non soggette (_non più valido dal 1 Gen 2021_)
-* N2.1 = non soggette ad IVA ai sensi degli artt. da 7 a 7-septies del DPR 633/72
-* N2.2 = non soggette – altri casi
+* N2.1 = Non soggette ad IVA ai sensi degli artt. da 7 a 7-septies del DPR 633/72
+* N2.2 = Non soggette – altri casi
 * N3 = Non imponibili (_non più valido dal 1 Gen 2021_)
 * N3.1 = Non imponibili – esportazioni
 * N3.2 = Non imponibili – cessioni intracomunitarie
